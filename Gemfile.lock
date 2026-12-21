@@ -94,7 +94,7 @@ GEM
       aws-sdk-ses (~> 1, >= 1.50.0)
       aws-sdk-sesv2 (~> 1, >= 1.34.0)
     aws-eventstream (1.4.1)
-    aws-partitions (1.1323.0)
+    aws-partitions (1.1324.0)
     aws-sdk-core (3.277.0)
       aws-eventstream (~> 1, >= 1.4.1)
       aws-partitions (~> 1, >= 1.992.0)
@@ -107,8 +107,8 @@ GEM
     aws-sdk-kms (1.148.0)
       aws-sdk-core (~> 3, >= 3.277.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-s3 (1.248.0)
-      aws-sdk-core (~> 3, >= 3.276.0)
+    aws-sdk-s3 (1.249.0)
+      aws-sdk-core (~> 3, >= 3.277.0)
       aws-sdk-kms (~> 1)
       aws-sigv4 (~> 1.5)
     aws-sdk-ses (1.102.0)
@@ -416,7 +416,7 @@ GEM
     regexp_parser (2.12.0)
     reline (0.8.0)
       io-console (~> 0.9)
-    rexml (3.4.8)
+    rexml (3.5.1)
     rollbar (3.8.0)
     rouge (5.0.0)
       strscan (~> 3.1)
@@ -640,10 +640,10 @@ CHECKSUMS
   attr_extras (7.1.0) sha256=d96fc9a9dd5d85ba2d37762440a816f840093959ae26bb90da994c2d9f1fc827
   aws-actionmailer-ses (1.2.0) sha256=e01ccfcc5bf1449abb91bb8b15e7945e97310144c7f67fee8d9b76de2e89107f
   aws-eventstream (1.4.1) sha256=ceb6a99c61df4bb00344e54aed0351574beca24f87a0d1487d1d2ed80929ce96
-  aws-partitions (1.1323.0) sha256=7d5a15a2076326a824b3fd4a3affd9103ac5f000fddd29a17df5531b824e3dfc
+  aws-partitions (1.1324.0) sha256=f229e14a3df07cab269872831b70ed3c0aa4a8c04e94f181dd2732197673e3a0
   aws-sdk-core (3.277.0) sha256=ca7416bdbf39c72360c18e44c316989a7c4b0655916e6cf661631417f0be42da
   aws-sdk-kms (1.148.0) sha256=7cbce5a6735b2bf10b27b1aafae36eaedacff49b84269079fd1a6e6897006f35
-  aws-sdk-s3 (1.248.0) sha256=ef989d3e484977852e34d93201614e9d7611fc588fafab746c9ecc2d5aceb91a
+  aws-sdk-s3 (1.249.0) sha256=f63e6f97ca743f613490dc3dd64c7e6a37f04094d90e305a247032693e6059fc
   aws-sdk-ses (1.102.0) sha256=02bca66d12b856c37fce614f0f2ed68198af1ae938f41e08c53afac3bda2618f
   aws-sdk-sesv2 (1.105.0) sha256=d6c52b1ffb44686718f7fa62d87635932995a4774691f039931c75798098ab4f
   aws-sigv4 (1.12.1) sha256=6973ff95cb0fd0dc58ba26e90e9510a2219525d07620c8babeb70ef831826c00
@@ -785,7 +785,7 @@ CHECKSUMS
   rdoc (8.1.0) sha256=befc37880a5cfd36dcb176c748b5fd5ee39dd3536a75e81824e4972ce230f60a
   regexp_parser (2.12.0) sha256=35a916a1d63190ab5c9009457136ae5f3c0c7512d60291d0d1378ba18ce08ebb
   reline (0.8.0) sha256=20788797551cb692dfb7a6b7e2b7e4de8560f31ba96c13582b359c5851f59837
-  rexml (3.4.8) sha256=bea035564803d2b68ec88d389c0adfc04f425ce1367b10e50b6eda70622ad5ee
+  rexml (3.5.1) sha256=4403168ff667e7506ed1f325a5ac4da95ba674fd340c578635337ef84571c4fc
   rollbar (3.8.0) sha256=655d2783c84c854634f4a1045f34ff8d390596ee4c481f01fe1b214423047a3e
   rouge (5.0.0) sha256=e2de9bba2f9cb88f8a73bca3643b560b2b398f32f91bf716f584477bc0175ebc
   rspec (3.13.2) sha256=206284a08ad798e61f86d7ca3e376718d52c0bc944626b2349266f239f820587
